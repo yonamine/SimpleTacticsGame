@@ -19,6 +19,7 @@ if(EMSCRIPTEN)
     target_link_options(${PROJECT_NAME} PRIVATE
         -sUSE_SDL=3
         -sALLOW_MEMORY_GROWTH=1
+        "SHELL:--shell-file \"${CMAKE_SOURCE_DIR}/web/shell.html\""
         "SHELL:--preload-file \"${CMAKE_SOURCE_DIR}/assets@/assets\""
     )
 else()

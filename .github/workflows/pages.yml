@@ -32,6 +32,7 @@ jobs:
           em++ src/main.cpp -std=c++23 -O2 \
             -sUSE_SDL=3 \
             -sALLOW_MEMORY_GROWTH=1 \
+            --shell-file web/shell.html \
             --preload-file assets@/assets \
             -o build-web/index.html
 
