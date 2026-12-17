@@ -1,0 +1,15 @@
+# Build directories
+build/
+build-web/
+out/
+
+# IDE / Editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# OS
+Thumbs.db
+.DS_Store
